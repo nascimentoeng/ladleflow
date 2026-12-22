@@ -1,0 +1,4 @@
+# Python 3.11+ instala NiceGUI 4.x (ex.: 4.2.0); Python 3.10 usa a serie 3.19.
+nicegui>=4.0; python_version >= "3.11"
+nicegui>=3.19,<4.0; python_version == "3.10"
+matplotlib>=3.8
